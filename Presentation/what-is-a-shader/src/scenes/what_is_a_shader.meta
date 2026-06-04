@@ -1,0 +1,14 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "details",
+      "targetTime": 16.49424838197758
+    },
+    {
+      "name": "style",
+      "targetTime": 20.119656575643646
+    }
+  ],
+  "seed": 2279251191
+}

@@ -1,0 +1,62 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "a",
+      "targetTime": 2.3371996188005864
+    },
+    {
+      "name": "b",
+      "targetTime": 10.474070146646659
+    },
+    {
+      "name": "dot",
+      "targetTime": 12.31636866955775
+    },
+    {
+      "name": "vOscillate",
+      "targetTime": 13.872268157418826
+    },
+    {
+      "name": "lines",
+      "targetTime": 22.943746748096103
+    },
+    {
+      "name": "circle!!",
+      "targetTime": 27.88829484924262
+    },
+    {
+      "name": "code",
+      "targetTime": 32.89637095669221
+    },
+    {
+      "name": "Time",
+      "targetTime": 38.55727047821978
+    },
+    {
+      "name": "split",
+      "targetTime": 42.564267405399505
+    },
+    {
+      "name": "spawn",
+      "targetTime": 44.564267405399505
+    },
+    {
+      "name": "move",
+      "targetTime": 46.671530213363454
+    },
+    {
+      "name": "moveX",
+      "targetTime": 49.831815845816
+    },
+    {
+      "name": "circular",
+      "targetTime": 53.331815845816
+    },
+    {
+      "name": "end",
+      "targetTime": 60.40415288519364
+    }
+  ],
+  "seed": 4099277026
+}

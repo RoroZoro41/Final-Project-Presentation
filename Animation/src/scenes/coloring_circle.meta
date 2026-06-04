@@ -1,0 +1,62 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "start",
+      "targetTime": 3.930842598444093
+    },
+    {
+      "name": "code",
+      "targetTime": 11.754785349343042
+    },
+    {
+      "name": "depending",
+      "targetTime": 15.461079175209663
+    },
+    {
+      "name": "red",
+      "targetTime": 24.53815169363358
+    },
+    {
+      "name": "rExplain",
+      "targetTime": 33.39065816515645
+    },
+    {
+      "name": "one",
+      "targetTime": 47.72272550142323
+    },
+    {
+      "name": "green",
+      "targetTime": 54.7136860369774
+    },
+    {
+      "name": "combine",
+      "targetTime": 62.97651928275612
+    },
+    {
+      "name": "FINALLY",
+      "targetTime": 75.51055102334968
+    },
+    {
+      "name": "COLOR",
+      "targetTime": 81.08085688956555
+    },
+    {
+      "name": "watch",
+      "targetTime": 83.5612276145819
+    },
+    {
+      "name": "looksie",
+      "targetTime": 90.5612276145819
+    },
+    {
+      "name": "screen",
+      "targetTime": 94.77720332613922
+    },
+    {
+      "name": "end",
+      "targetTime": 126.75294164082985
+    }
+  ],
+  "seed": 1226355972
+}

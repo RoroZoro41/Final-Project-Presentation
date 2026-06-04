@@ -1,0 +1,90 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "a",
+      "targetTime": 3.596522944275315
+    },
+    {
+      "name": "b",
+      "targetTime": 5.8275953664889695
+    },
+    {
+      "name": "c",
+      "targetTime": 8.895468590820265
+    },
+    {
+      "name": "type",
+      "targetTime": 10.248901410174039
+    },
+    {
+      "name": "fragment",
+      "targetTime": 14.672437804776274
+    },
+    {
+      "name": "color",
+      "targetTime": 21.032412707927747
+    },
+    {
+      "name": "done",
+      "targetTime": 25.28830908908647
+    },
+    {
+      "name": "point",
+      "targetTime": 30.68373138220349
+    },
+    {
+      "name": "arrow",
+      "targetTime": 32.79987720869447
+    },
+    {
+      "name": "radius",
+      "targetTime": 35.2202014173979
+    },
+    {
+      "name": "clean",
+      "targetTime": 38.37113842586438
+    },
+    {
+      "name": "run",
+      "targetTime": 46.34768811715581
+    },
+    {
+      "name": "center",
+      "targetTime": 52.61288465583966
+    },
+    {
+      "name": "cartesian",
+      "targetTime": 55.95563259815728
+    },
+    {
+      "name": "topleft",
+      "targetTime": 60.382539757274664
+    },
+    {
+      "name": "shiftX",
+      "targetTime": 64.87800389201898
+    },
+    {
+      "name": "shiftY",
+      "targetTime": 66.34853447119589
+    },
+    {
+      "name": "fullCirc",
+      "targetTime": 70.64620917169972
+    },
+    {
+      "name": "0.5",
+      "targetTime": 71.88536120773658
+    },
+    {
+      "name": "fullerCirc",
+      "targetTime": 75.62956533206763
+    },
+    {
+      "name": "end",
+      "targetTime": 84.76335632972442
+    }
+  ],
+  "seed": 1605287863
+}
